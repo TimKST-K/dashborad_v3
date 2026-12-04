@@ -266,6 +266,7 @@
     .tl-star.joint { color: #EB691E; }
     .tl-star.po { color: #009B64; }
     .tl-star.sm { position: static; display: inline-block; font-size: 22px; line-height: 1; filter: none; animation: none; }
+    .status-chip .ic { display: inline-flex; align-items: center; }
 
     /* Раскрывашка */
     .tl-details-cell {
@@ -880,6 +881,7 @@
             ${cellsHtml}
             <div class="tl-details-cell">
               <div class="details-container">
+                ${statusBlock(p)}
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
                   <div class="info-list">
                     <div class="info-item"><strong>Владелец:</strong> ${esc(p.owner)}</div>
@@ -919,7 +921,10 @@
 
     const STAGE_NAMES = { analysis: 'Анализ', current_state: 'Текущее состояние', target_state: 'Целевое состояние',
       decision: 'Принятие решения', implementation: 'Внедрение изменений', deployed: 'Завершён' };
-    const ROLE_CHIPS = { owner: ['!', 'На стороне владельца процесса'], joint: ['🤝', 'Совместная работа ПО и владельца'], po: ['★', 'Работа на стороне ПО'] };
+    const ROLE_CHIPS = {
+      owner: ['<span class="tl-mark owner sm">!</span>', 'На стороне владельца процесса'],
+      joint: ['<span class="tl-mark joint sm">🤝</span>', 'Совместная работа ПО и владельца'],
+      po: ['<span class="tl-star po sm">★</span>', 'Работа на стороне ПО'] };
     function statusBlock(p) {
       const r = p.status_report || {};
       const st = String(p.status || '').trim().toLowerCase();
@@ -935,11 +940,7 @@
         sec('Проблемы и риски', '!', '#E61E3C', r.issues),
         sec('Ближайшие шаги', '→', '#0F2D69', r.next)
       ].join('');
-      const paragraphs = String(r.text || '').split(/\n{2,}/).map(t => t.trim()).filter(Boolean)
-        .map(t => `<p>${esc(t).replace(/\n/g, '<br>')}</p>`).join('');
-      const body = (r.summary ? `<p class="status-summary">${esc(r.summary)}</p>` : '')
-        + (paragraphs ? `<div class="status-text">${paragraphs}</div>` : '')
-        + (sections ? `<div class="status-grid">${sections}</div>` : '');
+      const body = sections ? `<div class="status-grid">${sections}</div>` : '';
       return `<div class="status-card" style="--st-accent:${palette[0]}; --st-tint:${palette[1]}">
         <div class="status-head">
           <h4>Статус</h4>
