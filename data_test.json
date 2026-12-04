@@ -2,7 +2,7 @@
   "version": 1,
   "updated": "2026-12-04",
   "kpi": {
-    "projects_total": 66
+    "projects_total": 32
   },
   "projects": [
     {
@@ -507,10 +507,6 @@
         "implementation": {
           "status": "не начат"
         }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
       },
       "id": "p5"
     },
@@ -1166,33 +1162,6 @@
       "id": "p14"
     },
     {
-      "name": "Подбор сотрудников",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p15"
-    },
-    {
       "name": "Приём сотрудников",
       "stage_role": "po",
       "status": "завершён",
@@ -1229,88 +1198,7 @@
           "Создать шаблоны должностных инструкций и реестр их наличия"
         ]
       },
-      "id": "p16"
-    },
-    {
-      "name": "Развитие персонала",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p17"
-    },
-    {
-      "name": "Мотивация сотрудников",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p18"
-    },
-    {
-      "name": "Оценка персонала",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p19"
+      "id": "p15"
     },
     {
       "name": "Увольнение сотрудников",
@@ -1348,7 +1236,7 @@
           "Внедрить оффбординг: подготовку к уходу, передачу дел, получение обратной связи и поддержку сотрудника; сформировать реестр бывших работников"
         ]
       },
-      "id": "p20"
+      "id": "p16"
     },
     {
       "name": "Охрана труда",
@@ -1384,61 +1272,7 @@
           "Уточнить в документах условия, при которых переименование подразделения не требует повторного проведения СОУТ и оценки профессиональных рисков"
         ]
       },
-      "id": "p21"
-    },
-    {
-      "name": "Обучение сотрудников",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p22"
-    },
-    {
-      "name": "Кафетерий льгот",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p23"
+      "id": "p17"
     },
     {
       "name": "Подписание договоров ГПХ",
@@ -1474,7 +1308,7 @@
           "Закрепить сроки рассмотрения документов заказчиком и исполнителем, сократить количество согласующих до трёх"
         ]
       },
-      "id": "p24"
+      "id": "p18"
     },
     {
       "name": "Ввод штатных единиц",
@@ -1507,7 +1341,7 @@
           "Подача заявки на изменение штатного расписания реализована в виде сервиса в ЕЛК"
         ]
       },
-      "id": "p25"
+      "id": "p19"
     },
     {
       "name": "Отпуска",
@@ -1543,223 +1377,7 @@
           "Рассмотреть системные ограничения отпусков авансом и соответствующие правила"
         ]
       },
-      "id": "p26"
-    },
-    {
-      "name": "Командировки",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p27"
-    },
-    {
-      "name": "Воинский учет",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p28"
-    },
-    {
-      "name": "Спорт",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p29"
-    },
-    {
-      "name": "Маркетинг",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p30"
-    },
-    {
-      "name": "Дашборд для руководителей",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p31"
-    },
-    {
-      "name": "Календарь мероприятий",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p32"
-    },
-    {
-      "name": "Инвентаризация информационных систем и каналов",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p33"
-    },
-    {
-      "name": "Доработка цифровых систем",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p34"
+      "id": "p20"
     },
     {
       "name": "Закупки",
@@ -1796,7 +1414,7 @@
           "Интегрировать системы и настроить единый маршрут согласования счетов и актов без дублирующих действий"
         ]
       },
-      "id": "p35"
+      "id": "p21"
     },
     {
       "name": "Аттестационная комиссия",
@@ -1826,331 +1444,7 @@
           "Исключена характеристика как отдельный документ, необходимые сведения включены в представление на рассматриваемое лицо"
         ]
       },
-      "id": "p36"
-    },
-    {
-      "name": "Создание СМИ",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p37"
-    },
-    {
-      "name": "бронирование помещений",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p38"
-    },
-    {
-      "name": "Сувенирная продукция",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p39"
-    },
-    {
-      "name": "Стимулирование через финансовые приказы (не по ГПХ)",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p40"
-    },
-    {
-      "name": "Рассчет коммунальных платежей",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p41"
-    },
-    {
-      "name": "Оплата проживания студентом",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p42"
-    },
-    {
-      "name": "Верстка полиграфической продукции",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p43"
-    },
-    {
-      "name": "Выразительная кнопка",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p44"
-    },
-    {
-      "name": "Техническая поддержка в СЭД",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p45"
-    },
-    {
-      "name": "ЧТО-ТО еще из пилотов?",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p46"
-    },
-    {
-      "name": "Международные делегации и визиты",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p47"
-    },
-    {
-      "name": "Командировки зарубеж",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p48"
+      "id": "p22"
     },
     {
       "name": "Приём иностранных граждан",
@@ -2185,223 +1479,7 @@
           "Централизовать и упростить сопровождение: проработать единое оформление визовых приглашений, разрешений и оплаты госпошлин; исключить дублирование согласований, настроить уведомления и поддержку после въезда"
         ]
       },
-      "id": "p49"
-    },
-    {
-      "name": "Экспортный контроль",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p50"
-    },
-    {
-      "name": "Заселение и продление проживания иностранцев в профессорской гостинице",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p51"
-    },
-    {
-      "name": "Бронирование в комплексе Вороново",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p52"
-    },
-    {
-      "name": "Бронирование в комплексе Руза",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p53"
-    },
-    {
-      "name": "Подготовка KPI для административно-озяйственного блока",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p54"
-    },
-    {
-      "name": "Рекламная кампания",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p55"
-    },
-    {
-      "name": "Стандартизация создания сервисов ЕЛК",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p56"
-    },
-    {
-      "name": "ИИ агент по формированию новостной ленты для ИГ",
-      "stage_role": "po",
-      "status": "завершён",
-      "stages": {
-        "analysis": {
-          "status": "завершён"
-        },
-        "current_state": {
-          "status": "завершён"
-        },
-        "target_state": {
-          "status": "завершён"
-        },
-        "decision": {
-          "status": "завершён"
-        },
-        "implementation": {
-          "status": "завершён"
-        }
-      },
-      "result": {
-        "process_name": null,
-        "description_before": null
-      },
-      "id": "p57"
+      "id": "p23"
     },
     {
       "name": "Внесение данных об обучающихся и сотрудников, подлежащих воинскому учету",
@@ -2441,7 +1519,7 @@
           "Обеспечена фиксация данных, формируемых в КИС ВУ и ЗИК, в электронном журнале сведений."
         ]
       },
-      "id": "p58"
+      "id": "p24"
     },
     {
       "name": "Размещение персонала",
@@ -2482,7 +1560,7 @@
           "Инструкция и шаблон служебной записки размещены на сайте дирекции по строительству и недвижимости."
         ]
       },
-      "id": "p59"
+      "id": "p25"
     },
     {
       "name": "Автоматизация  расчета коммунальных платежей альтернативного размещения студентов",
@@ -2530,7 +1608,7 @@
           "Ручной расчет в Excel с последующей загрузкой данных из файла заменен автоматизированным расчетом непосредственно в СУР."
         ]
       },
-      "id": "p60"
+      "id": "p26"
     },
     {
       "name": "Уведомление о необходимости оплаты за проживание в общежитиях и гостиничном комплексе «Севастополь»",
@@ -2579,7 +1657,7 @@
           "Выполняется проверка задолженности по договору проживания на заданную дату и формируется уведомление с указанием номера договора и суммы к оплате."
         ]
       },
-      "id": "p61"
+      "id": "p27"
     },
     {
       "name": "Уведомление о необходимости оплаты за проживание  альтернативного размещения студентов",
@@ -2628,7 +1706,7 @@
           "Выполняется проверка задолженности по договору проживания на заданную дату и формируется уведомление с указанием номера договора и суммы к оплате."
         ]
       },
-      "id": "p62"
+      "id": "p28"
     },
     {
       "name": "Командирование сотрудников",
@@ -2673,7 +1751,7 @@
           "Внедрен сервис бронирования Smartway.Сотрудник самостоятельно выбирает билеты и гостиницу в личном кабинете. Исключена необходимость оплачивать поездку за свой счет."
         ]
       },
-      "id": "p63"
+      "id": "p29"
     },
     {
       "name": "Зарубежное командирование сотрудников",
@@ -2719,7 +1797,7 @@
           "Добавлен порядок действий командируемого для возмещения средств, если оплату произвело иное лицо"
         ]
       },
-      "id": "p64"
+      "id": "p30"
     },
     {
       "name": "Подготовка КПЭ для административно-хозяйственного блока",
@@ -2759,7 +1837,7 @@
           "В рамках сессии участкам были представлены подходы к определению сервисных результатов, атрибутах сервисных результатов, КПЭ, опережающих показателей. Итогом стратегической сессии является заполненный владельцами процессов документ, в котором указаны результаты, показатели и КПЭ по процессам структурных подразделений обеспечивающего блока"
         ]
       },
-      "id": "p65"
+      "id": "p31"
     },
     {
       "name": "Ознакомление обучающихся и сотрудников  с порядком воинского учета",
@@ -2792,7 +1870,7 @@
           "Добавлена информация для иногородних студентов об обязанностях по воинскому учету."
         ]
       },
-      "id": "p66"
+      "id": "p32"
     }
   ]
 }
