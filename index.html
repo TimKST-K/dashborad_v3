@@ -975,7 +975,7 @@
     function renderResultsTable(list) {
       const host = document.getElementById('tl-table-done');
       if (!list.length) {
-        host.innerHTML = '<div class="res-card"><div style="padding:32px; text-align:center; color:#929292;">Завершённых проектов пока нет</div></div>';
+        host.innerHTML = '<div class="res-card"><div style="padding:32px; text-align:center; color:#929292;">Раздел на этапе заполнения</div></div>';
         return;
       }
       const val = v => (v == null || v === '' ? '—' : esc(v));
