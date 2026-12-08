@@ -286,6 +286,17 @@
     .info-item strong { color: var(--text-main); font-weight: 600; display: inline-block; min-width: 110px; }
     
     .tl-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding: 14px 20px; font-size: 12px; color: var(--text-muted); background: #fff; position: relative; }
+    .tl-filters { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 20px; margin: 0 0 16px; display: flex; flex-direction: column; gap: 10px; }
+    .tl-filters:empty { display: none; }
+    .tlf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .tlf-title { font-size: 12px; color: var(--text-muted); min-width: 120px; }
+    .tlf-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); background: #fff; font-size: 12px; color: var(--text-main); cursor: pointer; font-family: inherit; line-height: 1.4; transition: background .15s, border-color .15s; }
+    .tlf-chip:hover { border-color: #234B9B; }
+    .tlf-chip.on { background: #234B9B; border-color: #234B9B; color: #fff; }
+    .tlf-chip.zero:not(.on) { opacity: .45; }
+    .tlf-chip .n { font-size: 11px; opacity: .7; }
+    .tlf-reset { margin-left: auto; font-size: 12px; color: #234B9B; background: none; border: none; cursor: pointer; font-family: inherit; padding: 4px 8px; }
+    .tlf-reset[hidden] { display: none; }
     .tl-legend > span { display: inline-flex; align-items: center; gap: 6px; }
     .tl-legend .tl-check.sm { position: static; width: 20px; height: 20px; line-height: 20px; font-size: 13px; }
 
@@ -460,6 +471,7 @@
     </div>
 
     <div class="section-title">Проекты в работе <span id="cnt-active"></span></div>
+    <div class="tl-filters" id="tl-filters"></div>
     <div id="tl-table-active"></div>
 
     <div class="section-title">Завершённые проекты <span id="cnt-done"></span></div>
@@ -975,7 +987,7 @@
     function renderResultsTable(list) {
       const host = document.getElementById('tl-table-done');
       if (!list.length) {
-        host.innerHTML = '<div class="res-card"><div style="padding:32px; text-align:center; color:#929292;">Раздел на этапе заполнения</div></div>';
+        host.innerHTML = '<div class="res-card"><div style="padding:32px; text-align:center; color:#929292;">Завершённых проектов пока нет</div></div>';
         return;
       }
       const val = v => (v == null || v === '' ? '—' : esc(v));
@@ -1026,12 +1038,79 @@
 
       const active = data.filter(p => !isDeployedStatus(p));
       const done = data.filter(p => isDeployedStatus(p));
-      document.getElementById('tl-table-active').innerHTML = tlSkeleton('active');
-      document.getElementById('cnt-active').textContent = active.length;
+      tlActiveAll = active;
+      if (!tlFiltersLoaded) { loadTlFilters(); tlFiltersLoaded = true; }
+      applyTlFilters();
       document.getElementById('cnt-done').textContent = done.length;
-      renderTimelineTable(active, 'active', 'Нет проектов в работе');
       renderResultsTable(done);
       syncTlVw();
+    }
+
+    // ===== Фильтры текущих проектов: внутри группы — «или», между группами — «и» =====
+    const TLF = { side: new Set(), stage: new Set(), status: new Set() };
+    let tlActiveAll = [];
+    let tlFiltersLoaded = false;
+    let tlFiltersBound = false;
+    const SIDE_KEYS = ['owner', 'joint', 'po'];
+    const SIDE_LABELS = { owner: 'На стороне владельца', joint: 'Совместно', po: 'Процессный офис' };
+    const sideOf = p => SIDE_KEYS.includes(p.stage_role) ? p.stage_role : 'po';
+    const statusOf = p => String(p.status || '').trim().toLowerCase() || 'не указан';
+    const FGET = { side: sideOf, stage: projectStageKey, status: statusOf };
+    const tlPass = (p, skip) => Object.keys(TLF).every(g => g === skip || !TLF[g].size || TLF[g].has(FGET[g](p)));
+    const tlAny = () => Object.values(TLF).some(s => s.size);
+    function tlGroups() {
+      const ord = ['в работе', 'на паузе'];
+      const rank = s => (ord.indexOf(s) < 0 ? 9 : ord.indexOf(s));
+      const statuses = [...new Set(tlActiveAll.map(statusOf))].sort((a, b) => rank(a) - rank(b));
+      return [
+        { key: 'side', title: 'Сторона работы', opts: SIDE_KEYS.map(k => ({ v: k, label: SIDE_LABELS[k], icon: ROLE_CHIPS[k][0] })) },
+        { key: 'stage', title: 'Этап проекта', opts: STAGE_KEYS.map(k => ({ v: k, label: STAGE_NAMES[k] })) },
+        { key: 'status', title: 'Статус проекта', opts: statuses.map(s => ({ v: s, label: s.charAt(0).toUpperCase() + s.slice(1) })) }
+      ];
+    }
+    function renderTlFilters() {
+      const box = document.getElementById('tl-filters');
+      if (!box) return;
+      if (!tlActiveAll.length) { box.innerHTML = ''; return; }
+      box.innerHTML = tlGroups().map(g => `<div class="tlf-row"><span class="tlf-title">${g.title}</span>`
+        + g.opts.map(o => {
+          const n = tlActiveAll.filter(p => tlPass(p, g.key) && FGET[g.key](p) === o.v).length;
+          const on = TLF[g.key].has(o.v);
+          return `<button type="button" class="tlf-chip${on ? ' on' : ''}${n ? '' : ' zero'}" data-g="${g.key}" data-v="${esc(o.v)}" aria-pressed="${on}">${o.icon || ''}${esc(o.label)} <span class="n">${n}</span></button>`;
+        }).join('') + '</div>').join('')
+        + `<div class="tlf-row"><button type="button" class="tlf-reset" data-reset="1"${tlAny() ? '' : ' hidden'}>✕ Сбросить фильтры</button></div>`;
+      if (!tlFiltersBound) {
+        tlFiltersBound = true;
+        box.addEventListener('click', e => {
+          const b = e.target.closest('button');
+          if (!b) return;
+          if (b.dataset.reset) { Object.values(TLF).forEach(s => s.clear()); }
+          else if (b.dataset.g) { const s = TLF[b.dataset.g]; s.has(b.dataset.v) ? s.delete(b.dataset.v) : s.add(b.dataset.v); }
+          applyTlFilters();
+        });
+      }
+    }
+    function saveTlFilters() {
+      try {
+        const u = new URLSearchParams(location.search);
+        Object.keys(TLF).forEach(g => { TLF[g].size ? u.set(g, [...TLF[g]].join(',')) : u.delete(g); });
+        history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u.toString() : '') + location.hash);
+      } catch (e) { /* например, при открытии файла напрямую */ }
+    }
+    function loadTlFilters() {
+      try {
+        const u = new URLSearchParams(location.search);
+        Object.keys(TLF).forEach(g => { const v = u.get(g); if (v) v.split(',').forEach(x => x && TLF[g].add(x)); });
+      } catch (e) { /* без фильтров из адреса */ }
+    }
+    function applyTlFilters() {
+      const filtered = tlActiveAll.filter(p => tlPass(p, null));
+      document.getElementById('tl-table-active').innerHTML = tlSkeleton('active');
+      document.getElementById('cnt-active').textContent = tlAny() ? `${filtered.length} из ${tlActiveAll.length}` : tlActiveAll.length;
+      renderTlFilters();
+      renderTimelineTable(filtered, 'active', tlAny() ? 'Нет проектов, подходящих под выбранные фильтры' : 'Нет проектов в работе');
+      syncTlVw();
+      saveTlFilters();
     }
 
     // ============================================================
